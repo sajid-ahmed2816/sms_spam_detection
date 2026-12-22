@@ -287,7 +287,7 @@ task7/
 ### 1. Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/sajid-ahmed2816/sms_spam_detection
 ```
 
 ### 2. Navigate to the Project Directory

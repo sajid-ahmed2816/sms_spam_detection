@@ -293,7 +293,7 @@ git clone https://github.com/sajid-ahmed2816/sms_spam_detection
 ### 2. Navigate to the Project Directory
 
 ```bash
-cd task7
+cd <YOUR_FOLDER_NAME>
 ```
 
 ### 3. Install Dependencies
